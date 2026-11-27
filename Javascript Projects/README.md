@@ -1,11 +1,3 @@
-
-
-
-[![GitHub issues](https://img.shields.io/github/issues/pradipchaudhary/100-js-projects)](https://github.com/pradipchaudhary/100-js-projects/issues)
-[![GitHub forks](https://img.shields.io/github/forks/pradipchaudhary/100-js-projects)](https://github.com/pradipchaudhary/100-js-projects/network)
-[![GitHub stars](https://img.shields.io/github/stars/pradipchaudhary/100-js-projects)](https://github.com/pradipchaudhary/100-js-projects/stargazers)
-[![GitHub license](https://img.shields.io/github/license/pradipchaudhary/100-js-projects)](https://github.com/pradipchaudhary/100-js-projects/blob/main/LICENSE)
-
 # 🚀 100 JavaScript Projects for Beginners to Intermediate Developers
 
 Welcome to the **[100 JavaScript Projects](https://100-javascript-projects.vercel.app//)** repository — your ultimate resource for mastering JavaScript through **hands-on, real-world projects**.
@@ -74,20 +66,6 @@ You can also explore and deploy the live version from the [official website](htt
 
 ---
 
-## 📝 Project Preview
-
-| #   | Project Name            | View Code                                                                                         |
-| --- | ----------------------- | -------------------------------------------------------------------------------------------------- |
-| 01  | To-Do List App          | [GitHub](https://github.com/pradipchaudhary/100-js-projects/tree/master/01-To-Do%20List%20App)   |
-| 02  | Simple Calculator       | [GitHub](https://github.com/pradipchaudhary/100-js-projects/simple-calculator)                   |
-| 03  | Digital Clock           | [GitHub](https://github.com/pradipchaudhary/100-js-projects/digital-clock)                       |
-| 04  | Tip Calculator          | [GitHub](https://github.com/pradipchaudhary/100-js-projects/tip-calculator)                      |
-| 05  | Temperature Converter   | [GitHub](https://github.com/pradipchaudhary/100-js-projects/temperature-converter)               |
-| 06  | Random Quote Generator  | [GitHub](https://github.com/pradipchaudhary/100-js-projects/random-quote-generator)              |
-| ... | ...                     | [View All Projects »](https://github.com/pradipchaudhary/100-js-projects)                        |
-
----
-
 ## 🧰 Tech Stack
 
 These projects are built using the following technologies:
@@ -116,26 +94,6 @@ git push origin feature/your-feature-name
 
 # Step 5: Open a Pull Request
 ```
-
-Please follow the [Contribution Guidelines](CONTRIBUTING.md) for a smooth review process.
-
----
-
-## 📄 License
-
-This project is licensed under the **MIT License**.  
-Feel free to use, modify, and share it. See the [LICENSE](LICENSE) file for details.
-
----
-
-## 📢 Contact
-
-If you have any suggestions, questions, or feedback, feel free to reach out:
-
-- 📬 **Email**: [chaudharypradip678@gmail.com](mailto:chaudharypradip678@gmail.com)  
-- 💼 **GitHub**: [@pradipchaudhary](https://github.com/pradipchaudhary)
-
----
 
 ## 🌟 Support & Share
 
