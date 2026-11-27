@@ -71,12 +71,7 @@ Please be respectful and considerate of others. We follow the [Contributor Coven
 
 ---
 
-## 📬 Need Help?
-
-If you're unsure how to get started or want to discuss an idea, feel free to open an issue or reach out on [Discussions](https://github.com/pradipchaudhary/100-javascript-projects/discussions) (if enabled).
-
----
 
 <strong>Happy Coding! 💻✨</strong>
-<p>— *Pradip Chaudhary*</p>
+
 
